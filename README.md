@@ -8,7 +8,7 @@
 
 <p align="left"> <a href="https://twitter.com/chgaurav36" target="blank"><img src="https://img.shields.io/twitter/follow/chgaurav36?logo=twitter&style=for-the-badge" alt="chgaurav36" /></a> </p>
 
-- 🌱 I’m currently learning **React, MongoDB, NodeJs, ExpressJs, WebRtc, SocketIO,**
+- 🌱 I’m currently working on  **React, SQL, NodeJs, ExpressJs,**
 
 - 💬 Ask me about **React, HTML, CSS, JavaScript, SQL**
 
